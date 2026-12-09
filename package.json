@@ -18,13 +18,14 @@
   },
   "dependencies": {
     "@aws-lambda-powertools/logger": "^2.37.0",
-    "@aws-sdk/client-dynamodb": "^3.1183.0",
-    "@aws-sdk/lib-dynamodb": "^3.1183.0",
+    "@aws-sdk/client-dynamodb": "^3.1184.0",
+    "@aws-sdk/lib-dynamodb": "^3.1184.0",
     "@aws-sdk/util-dynamodb": "^3.996.9",
+    "@hono/aws-lambda": "^1.0.2",
     "@hono/zod-validator": "^0.9.1",
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
-    "hono": "^4.13.23",
+    "hono": "^5.0.0",
     "uuid": "^14.0.3",
     "zod": "^4.6.7"
   },
@@ -38,18 +39,18 @@
     "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.28.0",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "^26.14.0",
+      "version": "^26.15.0",
       "onFail": "download"
     }
   },
